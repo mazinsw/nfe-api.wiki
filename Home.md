@@ -1,4 +1,4 @@
-### Nessa página será abordado como estruturar seu projeto para emitir nota fiscal usando a bilioteca NFe-API
+### Nessa página será abordado como estruturar seu projeto para emitir nota fiscal usando a biblioteca NFe-API
 
 - Informações necessárias para emissão de notas
 1. Certificado digital A1 e a senha do mesmo
